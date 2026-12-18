@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starlet Cosmic Lounge</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header class="hud">
+        <div>
+          <strong id="playerBadge">Lv.1 Player</strong>
+          <span id="roomBadge">Starlight Plaza</span>
+        </div>
+        <div class="hud-actions">
+          <button id="muteBtn" type="button">Audio: On</button>
+          <button id="levelUpBtn" type="button">+100 XP (Test)</button>
+        </div>
+      </header>
+
+      <section id="roomStage" class="stage" data-backdrop="starlight_plaza_sky">
+        <canvas id="avatarCanvas" width="320" height="320"></canvas>
+        <div id="nameTag" class="nametag">Player</div>
+      </section>
+
+      <nav id="roomBar" class="bar"></nav>
+
+      <section class="panels">
+        <div class="card">
+          <h3>Space Gas Station Gacha</h3>
+          <button id="pull1Btn" type="button">Pull x1</button>
+          <button id="pull10Btn" type="button">Pull x10</button>
+          <p id="pityText">Pity — Leg: 0/50 · Mythic: 0/100</p>
+          <ul id="petInventory"></ul>
+        </div>
+
+        <div class="card">
+          <h3>Level 20 Emotes</h3>
+          <div id="emoteList"></div>
+        </div>
+
+        <div class="card">
+          <h3>Double-Confirm Trade Sandbox</h3>
+          <button id="tradeLockBtn" type="button">Stage 1: Lock Offer</button>
+          <button id="tradeConfirmBtn" type="button">Stage 2: Final Confirm</button>
+          <button id="tradeMutateBtn" type="button">Swap Item (Test Anti-Scam)</button>
+          <p id="tradeStatus">State: OFFER</p>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
